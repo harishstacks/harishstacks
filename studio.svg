@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img">
   <title>Harish M — cyanotype meridian</title>
-  <desc>Cyanotype meridian for Harish M: designer and data science student. Punch holes from 13 public commits this week. Plates: Agro-Genix, weather, churn. Source github.</desc>
+  <desc>Cyanotype meridian for Harish M: designer and data science student. Punch holes from 9 public commits this week. Plates: Agro-Genix, weather, churn. Source github.</desc>
   <defs>
     <linearGradient id="bath" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#15608a"/>
@@ -9,7 +9,7 @@
       <stop offset="100%" stop-color="#04101c"/>
     </linearGradient>
     <filter id="chem" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="86" result="n"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="69" result="n"/>
       <feColorMatrix type="matrix" values="0 0 0 0 0.08  0 0 0 0 0.28  0 0 0 0 0.42  0 0 0 0.22 0" result="tint"/>
       <feBlend in="SourceGraphic" in2="tint" mode="multiply"/>
     </filter>
@@ -19,13 +19,13 @@
   </defs>
   <rect width="1200" height="720" fill="url(#bath)"/>
   <rect width="1200" height="720" fill="#0a3a68" filter="url(#chem)" opacity="0.55"/>
-  <ellipse cx="1040.1" cy="438.6" rx="55.9" ry="75.0" fill="#d7f2ea" opacity="0.03406377928911453" transform="rotate(15.1 1040.1 438.6)"/>
-<ellipse cx="257.4" cy="332.0" rx="73.4" ry="65.6" fill="#d7f2ea" opacity="0.06659263973245347" transform="rotate(-3.7 257.4 332.0)"/>
-<ellipse cx="891.5" cy="493.0" rx="150.4" ry="59.6" fill="#d7f2ea" opacity="0.03533636858122793" transform="rotate(-21.1 891.5 493.0)"/>
-<ellipse cx="698.4" cy="154.4" rx="133.2" ry="84.5" fill="#d7f2ea" opacity="0.06703745844239743" transform="rotate(17.0 698.4 154.4)"/>
-<ellipse cx="887.0" cy="175.6" rx="96.6" ry="27.9" fill="#d7f2ea" opacity="0.06904101480893429" transform="rotate(23.4 887.0 175.6)"/>
-<ellipse cx="321.0" cy="611.9" rx="125.1" ry="59.8" fill="#d7f2ea" opacity="0.059005607111697084" transform="rotate(11.9 321.0 611.9)"/>
-<ellipse cx="743.1" cy="314.9" rx="124.9" ry="29.9" fill="#d7f2ea" opacity="0.06721123233433367" transform="rotate(23.7 743.1 314.9)"/>
+  <ellipse cx="459.7" cy="667.6" rx="151.0" ry="86.8" fill="#d7f2ea" opacity="0.04832245335330579" transform="rotate(9.3 459.7 667.6)"/>
+<ellipse cx="91.7" cy="378.5" rx="128.6" ry="34.4" fill="#d7f2ea" opacity="0.056845064286982896" transform="rotate(-14.6 91.7 378.5)"/>
+<ellipse cx="671.4" cy="647.9" rx="47.1" ry="34.1" fill="#d7f2ea" opacity="0.051311898546395465" transform="rotate(17.9 671.4 647.9)"/>
+<ellipse cx="854.3" cy="433.3" rx="103.4" ry="62.5" fill="#d7f2ea" opacity="0.04731722569376792" transform="rotate(3.2 854.3 433.3)"/>
+<ellipse cx="569.6" cy="424.2" rx="90.2" ry="38.5" fill="#d7f2ea" opacity="0.05084506789511572" transform="rotate(-23.9 569.6 424.2)"/>
+<ellipse cx="487.8" cy="92.9" rx="144.7" ry="73.8" fill="#d7f2ea" opacity="0.0686166371791349" transform="rotate(-12.9 487.8 92.9)"/>
+<ellipse cx="1036.1" cy="84.1" rx="154.9" ry="60.6" fill="#d7f2ea" opacity="0.0328444120681491" transform="rotate(11.1 1036.1 84.1)"/>
   <line x1="18" y1="18" x2="40" y2="18" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
 <line x1="18" y1="18" x2="18" y2="40" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
 <line x1="1182" y1="18" x2="1160" y2="18" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
@@ -91,20 +91,16 @@
 <text x="1005.2" y="409.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#6aa0a8" opacity="0.55" text-anchor="middle">SAT</text>
 <text x="1033.1" y="421.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#6aa0a8" opacity="0.55" text-anchor="middle">SUN</text>
 <circle cx="818" cy="332" r="6" fill="none" stroke="#ff5a32" stroke-width="1.4"/><circle cx="818" cy="332" r="2" fill="#ff5a32"/>
-    <circle cx="876.1" cy="434.5" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="871.2" cy="428.0" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="920.3" cy="387.7" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="924.8" cy="360.3" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="872.7" cy="428.8" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="895.6" cy="413.7" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="918.1" cy="391.5" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="904.1" cy="309.3" r="3.1" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="922.8" cy="301.3" r="3.1" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="928.1" cy="300.1" r="3.1" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="868.3" cy="362.9" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="846.4" cy="384.5" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-<circle cx="848.6" cy="382.8" r="2.2" fill="#d7f2ea" opacity="0.92"/>
-    <line x1="810.7" y1="325.2" x2="993.5" y2="495.7" stroke="#ff5a32" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/><circle cx="993.5" cy="495.7" r="3.2" fill="#04101c" stroke="#ff5a32" stroke-width="1.3"/>
+    <circle cx="871.2" cy="431.0" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="873.9" cy="435.5" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="918.0" cy="389.4" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="923.2" cy="360.4" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="877.7" cy="431.2" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="895.3" cy="411.0" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="915.4" cy="392.0" r="2.2" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="922.8" cy="301.8" r="3.1" fill="#d7f2ea" opacity="0.92"/>
+<circle cx="931.1" cy="301.9" r="3.1" fill="#d7f2ea" opacity="0.92"/>
+    <line x1="810.7" y1="325.1" x2="992.8" y2="496.4" stroke="#ff5a32" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/><circle cx="992.8" cy="496.4" r="3.2" fill="#04101c" stroke="#ff5a32" stroke-width="1.3"/>
     
   </g>
 
@@ -115,5 +111,5 @@
 <circle cx="354" cy="628" r="34" fill="#062033" stroke="#d7f2ea" stroke-width="1"/><circle cx="335.3" cy="619.9" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="337.8" cy="621.8" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="340.3" cy="623.1" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="342.8" cy="619.6" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="345.3" cy="623.3" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="347.8" cy="624.3" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="350.3" cy="626.0" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="352.8" cy="625.2" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="355.2" cy="627.8" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="357.7" cy="633.1" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="360.2" cy="638.1" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="362.7" cy="637.4" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="365.2" cy="640.5" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="367.7" cy="640.5" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="370.2" cy="644.3" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="372.7" cy="645.3" r="1.6" fill="#ff5a32" opacity="0.85"/>
 <text x="398.0" y="620.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#ff5a32" letter-spacing="0.14em">03</text><text x="398.0" y="636.0" font-family="ui-sans-serif, system-ui, 'Segoe UI', sans-serif" font-size="11" fill="#d7f2ea">CHURN</text><text x="398.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#6aa0a8">WHO LEAVES</text>
 
-  <text x="48" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6aa0a8">PLATE  ·  2026-12-21T08:52:46Z  ·  SEED dd9e22df  ·  13 PUNCHES THIS WEEK  ·  NOW VALUE---ADDED---COURSE</text>
+  <text x="48" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6aa0a8">PLATE  ·  2026-12-22T08:53:03Z  ·  SEED 8fe03219  ·  9 PUNCHES THIS WEEK  ·  NOW VALUE---ADDED---COURSE</text>
 </svg>
