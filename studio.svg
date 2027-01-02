@@ -9,7 +9,7 @@
       <stop offset="100%" stop-color="#04101c"/>
     </linearGradient>
     <filter id="chem" x="-10%" y="-10%" width="120%" height="120%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="15" result="n"/>
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="31" result="n"/>
       <feColorMatrix type="matrix" values="0 0 0 0 0.08  0 0 0 0 0.28  0 0 0 0 0.42  0 0 0 0.22 0" result="tint"/>
       <feBlend in="SourceGraphic" in2="tint" mode="multiply"/>
     </filter>
@@ -19,13 +19,13 @@
   </defs>
   <rect width="1200" height="720" fill="url(#bath)"/>
   <rect width="1200" height="720" fill="#0a3a68" filter="url(#chem)" opacity="0.55"/>
-  <ellipse cx="973.8" cy="422.4" rx="44.1" ry="22.4" fill="#d7f2ea" opacity="0.04297018983353132" transform="rotate(-4.0 973.8 422.4)"/>
-<ellipse cx="1075.7" cy="301.8" rx="46.7" ry="28.6" fill="#d7f2ea" opacity="0.04698170531793326" transform="rotate(15.7 1075.7 301.8)"/>
-<ellipse cx="44.1" cy="471.8" rx="100.5" ry="29.9" fill="#d7f2ea" opacity="0.05550279394871625" transform="rotate(16.3 44.1 471.8)"/>
-<ellipse cx="471.8" cy="570.2" rx="155.5" ry="51.2" fill="#d7f2ea" opacity="0.03731383994012398" transform="rotate(-8.0 471.8 570.2)"/>
-<ellipse cx="208.1" cy="423.2" rx="125.6" ry="77.1" fill="#d7f2ea" opacity="0.043752095533904724" transform="rotate(-9.6 208.1 423.2)"/>
-<ellipse cx="998.1" cy="573.0" rx="61.0" ry="79.5" fill="#d7f2ea" opacity="0.04514765335943978" transform="rotate(-2.9 998.1 573.0)"/>
-<ellipse cx="187.9" cy="613.6" rx="148.8" ry="89.7" fill="#d7f2ea" opacity="0.03279460532794426" transform="rotate(20.0 187.9 613.6)"/>
+  <ellipse cx="735.4" cy="629.6" rx="135.4" ry="63.5" fill="#d7f2ea" opacity="0.06658209458565459" transform="rotate(-18.2 735.4 629.6)"/>
+<ellipse cx="634.5" cy="418.6" rx="52.7" ry="37.3" fill="#d7f2ea" opacity="0.030116401273868342" transform="rotate(-9.2 634.5 418.6)"/>
+<ellipse cx="1022.0" cy="443.1" rx="74.8" ry="75.3" fill="#d7f2ea" opacity="0.03263542500843515" transform="rotate(-6.8 1022.0 443.1)"/>
+<ellipse cx="1068.5" cy="632.0" rx="55.3" ry="83.0" fill="#d7f2ea" opacity="0.03130734158494268" transform="rotate(-11.3 1068.5 632.0)"/>
+<ellipse cx="561.5" cy="251.3" rx="134.5" ry="59.5" fill="#d7f2ea" opacity="0.04033217813044847" transform="rotate(10.0 561.5 251.3)"/>
+<ellipse cx="826.9" cy="470.8" rx="66.1" ry="56.7" fill="#d7f2ea" opacity="0.06256223311804177" transform="rotate(-16.1 826.9 470.8)"/>
+<ellipse cx="930.4" cy="91.9" rx="125.0" ry="83.5" fill="#d7f2ea" opacity="0.0644230922073519" transform="rotate(-6.3 930.4 91.9)"/>
   <line x1="18" y1="18" x2="40" y2="18" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
 <line x1="18" y1="18" x2="18" y2="40" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
 <line x1="1182" y1="18" x2="1160" y2="18" stroke="#d7f2ea" stroke-width="0.8" opacity="0.45"/>
@@ -91,11 +91,11 @@
 <text x="1005.2" y="409.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#6aa0a8" opacity="0.55" text-anchor="middle">SAT</text>
 <text x="1033.1" y="421.1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7" fill="#6aa0a8" opacity="0.55" text-anchor="middle">SUN</text>
 <circle cx="818" cy="332" r="6" fill="none" stroke="#ff5a32" stroke-width="1.4"/><circle cx="818" cy="332" r="2" fill="#ff5a32"/>
-    <circle cx="861.9" cy="409.1" r="2.2" fill="#ff5a32" opacity="0.92"/>
-<circle cx="876.3" cy="387.0" r="2.2" fill="#ff5a32" opacity="0.92"/>
-<circle cx="878.1" cy="390.8" r="2.2" fill="#ff5a32" opacity="0.92"/>
-<circle cx="881.7" cy="395.0" r="2.2" fill="#ff5a32" opacity="0.92"/>
-    <line x1="812.4" y1="323.7" x2="951.3" y2="531.6" stroke="#ff5a32" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/><circle cx="951.3" cy="531.6" r="3.2" fill="#04101c" stroke="#ff5a32" stroke-width="1.3"/>
+    <circle cx="859.2" cy="408.0" r="2.2" fill="#ff5a32" opacity="0.92"/>
+<circle cx="879.6" cy="394.6" r="2.2" fill="#ff5a32" opacity="0.92"/>
+<circle cx="873.9" cy="390.9" r="2.2" fill="#ff5a32" opacity="0.92"/>
+<circle cx="878.1" cy="392.8" r="2.2" fill="#ff5a32" opacity="0.92"/>
+    <line x1="811.1" y1="324.7" x2="982.4" y2="506.8" stroke="#ff5a32" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/><circle cx="982.4" cy="506.8" r="3.2" fill="#04101c" stroke="#ff5a32" stroke-width="1.3"/>
     
   </g>
 
@@ -106,5 +106,5 @@
 <circle cx="354" cy="628" r="34" fill="#062033" stroke="#d7f2ea" stroke-width="1"/><circle cx="335.3" cy="619.9" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="337.8" cy="621.8" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="340.3" cy="623.1" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="342.8" cy="619.6" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="345.3" cy="623.3" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="347.8" cy="624.3" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="350.3" cy="626.0" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="352.8" cy="625.2" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="355.2" cy="627.8" r="1.6" fill="#d7f2ea" opacity="0.85"/><circle cx="357.7" cy="633.1" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="360.2" cy="638.1" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="362.7" cy="637.4" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="365.2" cy="640.5" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="367.7" cy="640.5" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="370.2" cy="644.3" r="1.6" fill="#ff5a32" opacity="0.85"/><circle cx="372.7" cy="645.3" r="1.6" fill="#ff5a32" opacity="0.85"/>
 <text x="398.0" y="620.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#ff5a32" letter-spacing="0.14em">03</text><text x="398.0" y="636.0" font-family="ui-sans-serif, system-ui, 'Segoe UI', sans-serif" font-size="11" fill="#d7f2ea">CHURN</text><text x="398.0" y="650.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" fill="#6aa0a8">WHO LEAVES</text>
 
-  <text x="48" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6aa0a8">PLATE  ·  2027-01-01T09:45:39Z  ·  SEED 295c26bb  ·  4 PUNCHES THIS WEEK  ·  NOW 711725UAD134_FDE27</text>
+  <text x="48" y="684" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#6aa0a8">PLATE  ·  2027-01-02T09:07:50Z  ·  SEED a4911b05  ·  4 PUNCHES THIS WEEK  ·  NOW 711725UAD134_FDE27</text>
 </svg>
